@@ -1,42 +1,46 @@
 # RENTLENS
-
 ### BuildingBloCS Datathon 2026
 
-## Research Question
+## Overview
 
-Where can young Singaporeans find the best rental
-value in a rapidly changing HDB rental market?
+RENTLENS investigates housing rental affordability
+in Singapore using historical HDB rental approvals
+and official income statistics.
 
-## Main Objectives/MO
+## Research Questions
 
-- Analyse five years of HDB rental trends.
-- Identify the fastest-growing towns and flat types.
-- Investigate factors associated with rental prices.
-- Compare rental growth with income growth.
-- Develop a budget-based rental recommendation tool.
+- Which towns experienced the fastest rental growth?
+- Which flat types experienced the greatest increases?
+- What factors are associated with rental prices?
+- Has income growth kept pace with rental growth?
+- Where should renters search within their budget?
 
-## Types of software and languages used
+## Technologies
 
+- Google Colab
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Streamlit
 
-## Datasets
+## How to Run
 
-## Data Cleaning
+1. Download RENTLENS.ipynb and RENTLENS_Data.zip.
+2. Open Google Colab.
+3. Upload the notebook.
+4. Select Runtime > Run all.
+5. Upload the data ZIP when prompted.
+6. Navigate to Section 7 for the dashboard.
 
-## Methodology
+## Data Sources
 
-## Key Findings
+- HDB Renting Out of Flats
+- HDB Median Rent by Town and Flat Type
+- HDB Property Information
+- MOM Income by Age
 
-## Recommendations
+## Project Status
 
-## Limitations
-
-## Installation and Usage
-
-## Team Contributions
-
-## AI Usage Declaration
+Work in progress.
+Dashboard integration undergoing testing.
